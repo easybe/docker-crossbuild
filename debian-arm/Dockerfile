@@ -24,6 +24,7 @@ RUN dpkg --add-architecture arm64 && \
         gosu \
         kmod \
         less \
+        libdw-dev \
         libelf-dev \
         libgnutls28-dev \
         libncurses-dev \
